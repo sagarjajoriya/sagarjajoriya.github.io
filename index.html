@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .loading {
+      font-size: 4rem;
+      font-weight: bold;
+      letter-spacing: 10px;
+      display: flex;
+    }
+
+    .loading span {
+      animation: bounce 1.2s infinite;
+      display: inline-block;
+    }
+
+    .loading span:nth-child(1) { animation-delay: 0s; }
+    .loading span:nth-child(2) { animation-delay: 0.1s; }
+    .loading span:nth-child(3) { animation-delay: 0.2s; }
+    .loading span:nth-child(4) { animation-delay: 0.3s; }
+    .loading span:nth-child(5) { animation-delay: 0.4s; }
+    .loading span:nth-child(6) { animation-delay: 0.5s; }
+    .loading span:nth-child(7) { animation-delay: 0.6s; }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+        color: #38bdf8;
+      }
+      50% {
+        transform: translateY(-20px);
+        color: #facc15;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Welcome to My Website 🚀</h1>
+
+  <div class="loading">
+    <span>L</span>
+    <span>O</span>
+    <span>A</span>
+    <span>D</span>
+    <span>I</span>
+    <span>N</span>
+    <span>G</span>
+  </div>
+
+</body>
+</html>
